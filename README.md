@@ -1,0 +1,1 @@
+This project builds a Django web application for managing a library of books. It includes a Book model with title, author, and year published fields. The app provides a web interface to list books and REST API endpoints for CRUD operations. Use the admin panel to manage books. Run tests with pytest. Install dependencies and migrate the database before starting the server.
